@@ -6,6 +6,10 @@ Reusable agent skills by **Sven Hardy Benson**. The canonical engineering workfl
 
 The objective is not to generate activity. It is to land useful, verifiable changes with an auditable trail from problem to production.
 
+## Website
+
+The [GitHub Pages landing site](https://svyable.github.io/skills/) lives in [`docs/`](docs/). See [publishing instructions](docs/README.md); the URL becomes live once Pages is enabled and deployed.
+
 ## Skill catalog
 
 | Skill | Purpose |
